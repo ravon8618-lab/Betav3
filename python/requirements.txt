@@ -1,0 +1,22 @@
+# O servidor base usa apenas a biblioteca padrão do Python 3.10+.
+# Para rodar o motor Wan2GP Tensor-Parallel do MiniMax-H3 com GPU:
+torch
+mmgp==3.8.2
+comfy-kitchen==0.2.35
+transformers==4.54.0
+diffusers==0.36.0
+gguf==0.17.1
+optimum-quanto
+accelerate>=1.1.1
+huggingface_hub[hf_xet]
+hf_xet>=1.5.2
+sentencepiece
+soundfile
+psutil
+Pillow
+av
+ffmpeg-python
+imageio
+imageio-ffmpeg
+piexif
+# ffmpeg precisa estar instalado no sistema operacional.

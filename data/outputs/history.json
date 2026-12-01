@@ -1,0 +1,48 @@
+[
+  {
+    "id": "5856e42ff290",
+    "created": 1796101084.089,
+    "took": 1.6,
+    "file": "5856e42ff290.zip",
+    "kind": "zip",
+    "params": {
+      "mode": "t2va",
+      "prompt": "Smoke test frames_zip",
+      "seconds": 2,
+      "width": 256,
+      "height": 160,
+      "frames": 56,
+      "seed": -1,
+      "seed_used": 2110436398,
+      "steps": null,
+      "guidance": null,
+      "lora": null,
+      "lora_scale": null,
+      "output_format": "frames_zip",
+      "uploads": []
+    }
+  },
+  {
+    "id": "bde6058de527",
+    "created": 1796101076.364,
+    "took": 3.2,
+    "file": "bde6058de527.zip",
+    "kind": "zip",
+    "params": {
+      "mode": "t2va",
+      "prompt": "Smoke test frames_zip",
+      "seconds": 2,
+      "width": 256,
+      "height": 160,
+      "frames": 56,
+      "seed": -1,
+      "seed_used": 176010798,
+      "steps": null,
+      "guidance": null,
+      "lora": null,
+      "lora_scale": null,
+      "output_format": "frames_zip",
+      "uploads": []
+    }
+  }
+]
